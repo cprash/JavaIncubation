@@ -1,0 +1,618 @@
+Started by user [8mha:////4DmDpZrw4zg1nGME64Jvwb0AAWl1qgTp5JRRCE/LpnpIAAAAoh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzeEgYx/dLi1CL9osSM0pzijMSi3EQjQyNLQwCo5cEwywAAAA==[0mRahul Sharma7
+Running as SYSTEM
+Building in workspace C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle
+The recommended git tool is: NONE
+No credentials specified
+ > git.exe rev-parse --resolve-git-dir C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\.git # timeout=10
+Fetching changes from the remote Git repository
+ > git.exe config remote.origin.url https://github.com/frusteee/spring-petclinic.git # timeout=10
+Fetching upstream changes from https://github.com/frusteee/spring-petclinic.git
+ > git.exe --version # timeout=10
+ > git --version # 'git version 2.36.1.windows.1'
+ > git.exe fetch --tags --force --progress -- https://github.com/frusteee/spring-petclinic.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git.exe rev-parse "refs/remotes/origin/main^{commit}" # timeout=10
+Checking out Revision 516722647ae474746a84c197127e323135907d57 (refs/remotes/origin/main)
+ > git.exe config core.sparsecheckout # timeout=10
+ > git.exe checkout -f 516722647ae474746a84c197127e323135907d57 # timeout=10
+Commit message: "Gradle wrapper files should have correct line endings"
+ > git.exe rev-list --no-walk 516722647ae474746a84c197127e323135907d57 # timeout=10
+[petClinic_FreeStysle] $ cmd.exe /C "mvn clean package && exit %%ERRORLEVEL%%"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 3.2.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.pom
+Progress (1): 2.8/6.8 kBProgress (1): 5.5/6.8 kBProgress (1): 6.8 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.pom (6.8 kB at 33 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-plugins/37/maven-plugins-37.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-plugins/37/maven-plugins-37.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/37/maven-plugins-37.pom
+Progress (1): 2.8/9.9 kBProgress (1): 5.5/9.9 kBProgress (1): 8.3/9.9 kBProgress (1): 9.9 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/37/maven-plugins-37.pom (9.9 kB at 118 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.jar
+Progress (1): 2.8/27 kBProgress (1): 5.5/27 kBProgress (1): 8.3/27 kBProgress (1): 11/27 kB Progress (1): 14/27 kBProgress (1): 17/27 kBProgress (1): 19/27 kBProgress (1): 22/27 kBProgress (1): 25/27 kBProgress (1): 27 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.3.0/maven-jar-plugin-3.3.0.jar (27 kB at 297 kB/s)
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-clean-plugin:3.3.2:clean (default-clean) @ spring-petclinic ---
+[INFO] Deleting C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\target
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-enforcer-plugin:3.4.1:enforce (enforce-java) @ spring-petclinic ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- spring-javaformat-maven-plugin:0.0.40:validate (default) @ spring-petclinic ---
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) @ spring-petclinic ---
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- jacoco-maven-plugin:0.8.11:prepare-agent (default) @ spring-petclinic ---
+[INFO] argLine set to -javaagent:C:\\Users\\Rahul_Sharma7\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.11\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\Users\\Rahul_Sharma7\\.jenkins\\workspace\\petClinic_FreeStysle\\target\\jacoco.exec
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- git-commit-id-maven-plugin:6.0.0:revision (default) @ spring-petclinic ---
+[INFO] dotGitDirectory 'C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\.git'
+[INFO] Collected git.build.user.name with value Rahul Sharma
+[INFO] Collected git.build.user.email with value Rahul_Sharma7@epam.com
+[INFO] Using environment variable based branch name. GIT_BRANCH = origin/main
+[INFO] Collected git.branch with value origin/main
+[INFO] --always = true
+[INFO] --dirty = -dirty
+[INFO] --abbrev = 7
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] evalCommit is [516722647ae474746a84c197127e323135907d57]
+[INFO] Collected git.commit.id.describe with value 5167226
+[INFO] Collected git.commit.id.describe-short with value 5167226
+[INFO] Collected git.commit.id with value 516722647ae474746a84c197127e323135907d57
+[INFO] Collected git.commit.id.abbrev with value 5167226
+[INFO] Collected git.dirty with value false
+[INFO] Collected git.commit.user.name with value Maksim Sasnouski
+[INFO] Collected git.commit.user.email with value qeeqez@gmail.com
+[INFO] Collected git.commit.message.full with value Gradle wrapper files should have correct line endings
+[INFO] Collected git.commit.message.short with value Gradle wrapper files should have correct line endings
+[INFO] Collected git.commit.time with value 2024-02-29T20:05:20+0530
+[INFO] Collected git.commit.author.time with value 2024-02-29T15:45:20+0530
+[INFO] Collected git.commit.committer.time with value 2024-02-29T15:45:20+0530
+[INFO] Collected git.remote.origin.url with value https://github.com/frusteee/spring-petclinic.git
+[INFO] Collected git.tags with value 
+[INFO] evalCommit is [516722647ae474746a84c197127e323135907d57]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.name with value 
+[INFO] evalCommit is [516722647ae474746a84c197127e323135907d57]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.commit.count with value 
+[INFO] Collected git.total.commit.count with value 893
+[INFO] Collected git.local.branch.ahead with value NO_REMOTE
+[INFO] Collected git.local.branch.behind with value NO_REMOTE
+[INFO] Collected git.build.time with value 2023-05-10T13:12:50+0530
+[INFO] Collected git.build.version with value 3.2.0-SNAPSHOT
+[INFO] Collected git.build.host with value EPINGUGW0218
+[INFO] Collected git.build.number with value 5
+[INFO] including property 'git.tags' in results
+[INFO] including property 'git.build.version' in results
+[INFO] including property 'git.branch' in results
+[INFO] including property 'git.build.host' in results
+[INFO] including property 'git.build.number' in results
+[INFO] including property 'git.commit.id' in results
+[INFO] including property 'git.commit.user.email' in results
+[INFO] including property 'git.local.branch.behind' in results
+[INFO] including property 'git.commit.author.time' in results
+[INFO] including property 'git.build.user.name' in results
+[INFO] including property 'git.dirty' in results
+[INFO] including property 'git.closest.tag.commit.count' in results
+[INFO] including property 'git.commit.user.name' in results
+[INFO] including property 'git.commit.id.abbrev' in results
+[INFO] including property 'git.commit.id.describe-short' in results
+[INFO] including property 'git.total.commit.count' in results
+[INFO] including property 'git.commit.id.describe' in results
+[INFO] including property 'git.build.user.email' in results
+[INFO] including property 'git.commit.message.short' in results
+[INFO] including property 'git.commit.committer.time' in results
+[INFO] including property 'git.closest.tag.name' in results
+[INFO] including property 'git.local.branch.ahead' in results
+[INFO] including property 'git.commit.time' in results
+[INFO] including property 'git.build.time' in results
+[INFO] including property 'git.commit.message.full' in results
+[INFO] including property 'git.remote.origin.url' in results
+[INFO] Writing properties file [C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\target\classes\git.properties] (for project petclinic)...
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- spring-boot-maven-plugin:3.2.1:build-info (default) @ spring-petclinic ---
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ spring-petclinic ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 43 resources from src\main\resources to target\classes
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-compiler-plugin:3.11.0:compile (default-compile) @ spring-petclinic ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 24 source files with javac [debug release 17] to target\classes
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ spring-petclinic ---
+[INFO] skip non existing resourceDirectory C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\src\test\resources
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-compiler-plugin:3.11.0:testCompile (default-testCompile) @ spring-petclinic ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 15 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-surefire-plugin:3.1.2:test (default-test) @ spring-petclinic ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.springframework.samples.petclinic.model.ValidatorTests
+15:34:15.990 [main] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 8.0.1.Final
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.726 s -- in org.springframework.samples.petclinic.model.ValidatorTests
+15:34:16.856 [main] INFO org.testcontainers.dockerclient.DockerMachineClientProviderStrategy -- docker-machine executable was not found on PATH ([%path%, C:\Program Files\Java\jdk-21\bin, C:\apache-maven-3.8.5\bin])
+15:34:16.859 [main] ERROR org.testcontainers.dockerclient.DockerClientProviderStrategy -- Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+[INFO] Running org.springframework.samples.petclinic.MySqlIntegrationTests
+[8mha:////4CKnLz7DtPD1rNEpm5o2w26uE29C8JvClpOUGfrE3IhBAAAAYh+LCAAAAAAAAP9b85aBtbiIQSWjNKU4P0+vJLE4u1gvPjexLDVPzxdEhicW5WXmpfvll6SeOJwgmrt9CSsTA0NFEYMUVEtyfl5xfk6qnjOEBilkgABGkMICAEQzmI1iAAAA[0m[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.001 s -- in org.springframework.samples.petclinic.MySqlIntegrationTests
+[INFO] Running org.springframework.samples.petclinic.owner.OwnerControllerTests
+15:34:17.003 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.OwnerControllerTests]: OwnerControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:34:17.216 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.OwnerControllerTests
+15:34:17.322 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.1
+
+
+2024-03-11T15:34:17.744+05:30  INFO 20004 --- [           main] o.s.s.p.owner.OwnerControllerTests       : Starting OwnerControllerTests using Java 21.0.2 with PID 20004 (started by Rahul_Sharma7 in C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle)
+2024-03-11T15:34:17.748+05:30  INFO 20004 --- [           main] o.s.s.p.owner.OwnerControllerTests       : No active profile set, falling back to 1 default profile: "default"
+WARNING: A Java agent has been loaded dynamically (C:\Users\Rahul_Sharma7\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.10\byte-buddy-agent-1.14.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2024-03-11T15:34:20.284+05:30  INFO 20004 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2024-03-11T15:34:20.284+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2024-03-11T15:34:20.285+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2024-03-11T15:34:20.315+05:30  INFO 20004 --- [           main] o.s.s.p.owner.OwnerControllerTests       : Started OwnerControllerTests in 3.008 seconds (process running for 5.457)
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.342 s -- in org.springframework.samples.petclinic.owner.OwnerControllerTests
+[INFO] Running org.springframework.samples.petclinic.owner.PetControllerTests
+2024-03-11T15:34:21.214+05:30  INFO 20004 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.PetControllerTests]: PetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-11T15:34:21.226+05:30  INFO 20004 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.PetControllerTests
+2024-03-11T15:34:21.234+05:30  INFO 20004 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.1
+
+
+2024-03-11T15:34:21.262+05:30  INFO 20004 --- [           main] o.s.s.p.owner.PetControllerTests         : Starting PetControllerTests using Java 21.0.2 with PID 20004 (started by Rahul_Sharma7 in C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle)
+2024-03-11T15:34:21.262+05:30  INFO 20004 --- [           main] o.s.s.p.owner.PetControllerTests         : No active profile set, falling back to 1 default profile: "default"
+2024-03-11T15:34:21.501+05:30  INFO 20004 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2024-03-11T15:34:21.502+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2024-03-11T15:34:21.502+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2024-03-11T15:34:21.509+05:30  INFO 20004 --- [           main] o.s.s.p.owner.PetControllerTests         : Started PetControllerTests in 0.275 seconds (process running for 6.65)
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.457 s -- in org.springframework.samples.petclinic.owner.PetControllerTests
+[INFO] Running org.springframework.samples.petclinic.owner.PetTypeFormatterTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in org.springframework.samples.petclinic.owner.PetTypeFormatterTests
+[INFO] Running org.springframework.samples.petclinic.owner.VisitControllerTests
+2024-03-11T15:34:21.717+05:30  INFO 20004 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.VisitControllerTests]: VisitControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-11T15:34:21.731+05:30  INFO 20004 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.VisitControllerTests
+2024-03-11T15:34:21.736+05:30  INFO 20004 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.1
+
+
+2024-03-11T15:34:21.759+05:30  INFO 20004 --- [           main] o.s.s.p.owner.VisitControllerTests       : Starting VisitControllerTests using Java 21.0.2 with PID 20004 (started by Rahul_Sharma7 in C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle)
+2024-03-11T15:34:21.759+05:30  INFO 20004 --- [           main] o.s.s.p.owner.VisitControllerTests       : No active profile set, falling back to 1 default profile: "default"
+2024-03-11T15:34:21.971+05:30  INFO 20004 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2024-03-11T15:34:21.972+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2024-03-11T15:34:21.972+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2024-03-11T15:34:21.981+05:30  INFO 20004 --- [           main] o.s.s.p.owner.VisitControllerTests       : Started VisitControllerTests in 0.245 seconds (process running for 7.122)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.331 s -- in org.springframework.samples.petclinic.owner.VisitControllerTests
+[INFO] Running org.springframework.samples.petclinic.PetClinicIntegrationTests
+2024-03-11T15:34:22.051+05:30  INFO 20004 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.PetClinicIntegrationTests]: PetClinicIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-11T15:34:22.062+05:30  INFO 20004 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.PetClinicIntegrationTests
+2024-03-11T15:34:22.073+05:30  INFO 20004 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.1
+
+
+2024-03-11T15:34:22.101+05:30  INFO 20004 --- [           main] o.s.s.p.PetClinicIntegrationTests        : Starting PetClinicIntegrationTests using Java 21.0.2 with PID 20004 (started by Rahul_Sharma7 in C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle)
+2024-03-11T15:34:22.101+05:30  INFO 20004 --- [           main] o.s.s.p.PetClinicIntegrationTests        : No active profile set, falling back to 1 default profile: "default"
+2024-03-11T15:34:22.725+05:30  INFO 20004 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-03-11T15:34:22.769+05:30  INFO 20004 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 2 JPA repository interfaces.
+2024-03-11T15:34:23.734+05:30  INFO 20004 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2024-03-11T15:34:23.750+05:30  INFO 20004 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-03-11T15:34:23.751+05:30  INFO 20004 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2024-03-11T15:34:23.833+05:30  INFO 20004 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-03-11T15:34:23.834+05:30  INFO 20004 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1731 ms
+2024-03-11T15:34:24.167+05:30  INFO 20004 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-03-11T15:34:24.535+05:30  INFO 20004 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:56d6670a-7964-464d-b8da-cc0f38f008af user=SA
+2024-03-11T15:34:24.537+05:30  INFO 20004 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-03-11T15:34:24.793+05:30  INFO 20004 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-03-11T15:34:24.904+05:30  INFO 20004 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.1.Final
+2024-03-11T15:34:24.962+05:30  INFO 20004 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2024-03-11T15:34:25.105+05:30  INFO 20004 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-03-11T15:34:26.316+05:30  INFO 20004 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-03-11T15:34:26.318+05:30  INFO 20004 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-03-11T15:34:26.645+05:30  INFO 20004 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2024-03-11T15:34:28.051+05:30  INFO 20004 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoint(s) beneath base path '/actuator'
+2024-03-11T15:34:28.160+05:30  INFO 20004 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 53746 (http) with context path ''
+2024-03-11T15:34:28.165+05:30  INFO 20004 --- [           main] o.s.s.p.PetClinicIntegrationTests        : Started PetClinicIntegrationTests in 6.093 seconds (process running for 13.307)
+2024-03-11T15:34:28.522+05:30  INFO 20004 --- [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-03-11T15:34:28.523+05:30  INFO 20004 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-03-11T15:34:28.524+05:30  INFO 20004 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.581 s -- in org.springframework.samples.petclinic.PetClinicIntegrationTests
+[INFO] Running org.springframework.samples.petclinic.PostgresIntegrationTests
+2024-03-11T15:34:28.632+05:30  INFO 20004 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.PostgresIntegrationTests]: PostgresIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-11T15:34:28.635+05:30  INFO 20004 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.PostgresIntegrationTests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in org.springframework.samples.petclinic.PostgresIntegrationTests
+[INFO] Running org.springframework.samples.petclinic.service.ClinicServiceTests
+2024-03-11T15:34:28.653+05:30  INFO 20004 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.ClinicServiceTests]: ClinicServiceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-11T15:34:28.671+05:30  INFO 20004 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.ClinicServiceTests
+2024-03-11T15:34:28.681+05:30  INFO 20004 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.1
+
+
+2024-03-11T15:34:28.698+05:30  INFO 20004 --- [           main] o.s.s.p.service.ClinicServiceTests       : Starting ClinicServiceTests using Java 21.0.2 with PID 20004 (started by Rahul_Sharma7 in C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle)
+2024-03-11T15:34:28.699+05:30  INFO 20004 --- [           main] o.s.s.p.service.ClinicServiceTests       : No active profile set, falling back to 1 default profile: "default"
+2024-03-11T15:34:28.768+05:30  INFO 20004 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-03-11T15:34:28.778+05:30  INFO 20004 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 2 JPA repository interfaces.
+2024-03-11T15:34:28.805+05:30  INFO 20004 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2024-03-11T15:34:28.808+05:30  INFO 20004 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:3c6c2a9a-092b-42dd-97ba-9bbee07aca99 user=SA
+2024-03-11T15:34:28.808+05:30  INFO 20004 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2024-03-11T15:34:28.848+05:30  INFO 20004 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-03-11T15:34:28.851+05:30  INFO 20004 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2024-03-11T15:34:28.855+05:30  INFO 20004 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-03-11T15:34:28.977+05:30  INFO 20004 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-03-11T15:34:28.977+05:30  INFO 20004 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-03-11T15:34:29.014+05:30  INFO 20004 --- [           main] o.s.s.p.service.ClinicServiceTests       : Started ClinicServiceTests in 0.335 seconds (process running for 14.155)
+Hibernate: select v1_0.id,v1_0.first_name,v1_0.last_name from vets v1_0
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,t1_0.id,t1_0.name from pets p1_0 left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.owner_id=? order by p1_0.name
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,t1_0.id,t1_0.name from pets p1_0 left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.owner_id=? order by p1_0.name
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: insert into visits (visit_date,description,id) values (?,?,default)
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: update owners set address=?,city=?,first_name=?,last_name=?,telephone=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+Hibernate: insert into pets (birth_date,name,type_id,id) values (?,?,?,default)
+Hibernate: update pets set owner_id=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: update pets set birth_date=?,name=?,type_id=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.578 s -- in org.springframework.samples.petclinic.service.ClinicServiceTests
+[INFO] Running org.springframework.samples.petclinic.system.CrashControllerIntegrationTests
+2024-03-11T15:34:29.244+05:30  INFO 20004 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.1
+
+
+2024-03-11T15:34:29.262+05:30  INFO 20004 --- [           main] .s.s.p.s.CrashControllerIntegrationTests : Starting CrashControllerIntegrationTests using Java 21.0.2 with PID 20004 (started by Rahul_Sharma7 in C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle)
+2024-03-11T15:34:29.263+05:30  INFO 20004 --- [           main] .s.s.p.s.CrashControllerIntegrationTests : No active profile set, falling back to 1 default profile: "default"
+2024-03-11T15:34:29.614+05:30  INFO 20004 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2024-03-11T15:34:29.615+05:30  INFO 20004 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-03-11T15:34:29.616+05:30  INFO 20004 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2024-03-11T15:34:29.643+05:30  INFO 20004 --- [           main] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
+2024-03-11T15:34:29.643+05:30  INFO 20004 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 378 ms
+2024-03-11T15:34:30.079+05:30  INFO 20004 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 0 endpoint(s) beneath base path '/actuator'
+2024-03-11T15:34:30.122+05:30  INFO 20004 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 53748 (http) with context path ''
+2024-03-11T15:34:30.127+05:30  INFO 20004 --- [           main] .s.s.p.s.CrashControllerIntegrationTests : Started CrashControllerIntegrationTests in 0.884 seconds (process running for 15.269)
+2024-03-11T15:34:30.138+05:30  INFO 20004 --- [o-auto-2-exec-1] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-03-11T15:34:30.138+05:30  INFO 20004 --- [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-03-11T15:34:30.139+05:30  INFO 20004 --- [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2024-03-11T15:34:30.144+05:30 ERROR 20004 --- [o-auto-2-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Expected: controller used to showcase what happens when an exception is thrown] with root cause
+
+java.lang.RuntimeException: Expected: controller used to showcase what happens when an exception is thrown
+	at org.springframework.samples.petclinic.system.CrashController.triggerException(CrashController.java:33) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:262) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.17.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.17.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-03-11T15:34:30.192+05:30 ERROR 20004 --- [o-auto-2-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Expected: controller used to showcase what happens when an exception is thrown] with root cause
+
+java.lang.RuntimeException: Expected: controller used to showcase what happens when an exception is thrown
+	at org.springframework.samples.petclinic.system.CrashController.triggerException(CrashController.java:33) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:262) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.17.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.2.jar:6.1.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.17.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.2.jar:6.1.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.044 s -- in org.springframework.samples.petclinic.system.CrashControllerIntegrationTests
+[INFO] Running org.springframework.samples.petclinic.system.CrashControllerTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.springframework.samples.petclinic.system.CrashControllerTests
+[INFO] Running org.springframework.samples.petclinic.vet.VetControllerTests
+2024-03-11T15:34:30.280+05:30  INFO 20004 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.vet.VetControllerTests]: VetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-11T15:34:30.294+05:30  INFO 20004 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.vet.VetControllerTests
+2024-03-11T15:34:30.299+05:30  INFO 20004 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.1
+
+
+2024-03-11T15:34:30.317+05:30  INFO 20004 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : Starting VetControllerTests using Java 21.0.2 with PID 20004 (started by Rahul_Sharma7 in C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle)
+2024-03-11T15:34:30.317+05:30  INFO 20004 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : No active profile set, falling back to 1 default profile: "default"
+2024-03-11T15:34:30.502+05:30  INFO 20004 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2024-03-11T15:34:30.502+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2024-03-11T15:34:30.502+05:30  INFO 20004 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2024-03-11T15:34:30.506+05:30  INFO 20004 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : Started VetControllerTests in 0.206 seconds (process running for 15.648)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.337 s -- in org.springframework.samples.petclinic.vet.VetControllerTests
+[INFO] Running org.springframework.samples.petclinic.vet.VetTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in org.springframework.samples.petclinic.vet.VetTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[8mha:////4CKnLz7DtPD1rNEpm5o2w26uE29C8JvClpOUGfrE3IhBAAAAYh+LCAAAAAAAAP9b85aBtbiIQSWjNKU4P0+vJLE4u1gvPjexLDVPzxdEhicW5WXmpfvll6SeOJwgmrt9CSsTA0NFEYMUVEtyfl5xfk6qnjOEBilkgABGkMICAEQzmI1iAAAA[0m[WARNING] Tests run: 45, Failures: 0, Errors: 0, Skipped: 2
+[INFO] 
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- jacoco-maven-plugin:0.8.11:report (report) @ spring-petclinic ---
+[INFO] Loading execution data file C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\target\jacoco.exec
+[INFO] Analyzed bundle 'petclinic' with 21 classes
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-jar-plugin:3.3.0:jar (default-jar) @ spring-petclinic ---
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom
+Progress (1): 2.8/3.9 kBProgress (1): 3.9 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.pom (3.9 kB at 49 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom
+Progress (1): 2.8/6.0 kBProgress (1): 5.5/6.0 kBProgress (1): 6.0 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.pom (6.0 kB at 70 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom
+Progress (1): 4.1/6.3 kBProgress (1): 6.3 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.pom (6.3 kB at 96 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/commons/commons-compress/1.21/commons-compress-1.21.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/commons/commons-compress/1.21/commons-compress-1.21.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.21/commons-compress-1.21.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.21/commons-compress-1.21.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/tukaani/xz/1.9/xz-1.9.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/tukaani/xz/1.9/xz-1.9.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.pom
+Progress (1): 2.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.pom (2.0 kB at 31 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/tukaani/xz/1.9/xz-1.9.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/tukaani/xz/1.9/xz-1.9.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar (0 B at 0 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar
+Progress (1): 4.1/267 kBProgress (1): 8.2/267 kBProgress (1): 12/267 kB Progress (1): 16/267 kBProgress (1): 20/267 kBProgress (1): 25/267 kBProgress (1): 29/267 kBProgress (1): 33/267 kBProgress (1): 37/267 kBProgress (1): 41/267 kBProgress (1): 45/267 kBProgress (1): 49/267 kBProgress (1): 53/267 kBProgress (1): 57/267 kBProgress (1): 61/267 kBProgress (1): 66/267 kBProgress (2): 66/267 kB | 2.8/26 kBProgress (2): 66/267 kB | 5.5/26 kBProgress (2): 66/267 kB | 8.3/26 kBProgress (2): 66/267 kB | 11/26 kB Progress (2): 66/267 kB | 14/26 kBProgress (2): 70/267 kB | 14/26 kBProgress (2): 74/267 kB | 14/26 kBProgress (2): 78/267 kB | 14/26 kBProgress (2): 82/267 kB | 14/26 kBProgress (2): 86/267 kB | 14/26 kBProgress (2): 90/267 kB | 14/26 kBProgress (2): 94/267 kB | 14/26 kBProgress (2): 98/267 kB | 14/26 kBProgress (2): 98/267 kB | 17/26 kBProgress (3): 98/267 kB | 17/26 kB | 4.1/79 kBProgress (4): 98/267 kB | 17/26 kB | 4.1/79 kB | 4.1/116 kBProgress (4): 98/267 kB | 17/26 kB | 8.2/79 kB | 4.1/116 kBProgress (4): 98/267 kB | 17/26 kB | 8.2/79 kB | 8.2/116 kBProgress (4): 98/267 kB | 17/26 kB | 12/79 kB | 8.2/116 kB Progress (4): 98/267 kB | 17/26 kB | 16/79 kB | 8.2/116 kBProgress (4): 98/267 kB | 17/26 kB | 16/79 kB | 12/116 kB Progress (4): 98/267 kB | 17/26 kB | 16/79 kB | 16/116 kBProgress (4): 98/267 kB | 20/26 kB | 16/79 kB | 16/116 kBProgress (4): 98/267 kB | 23/26 kB | 16/79 kB | 16/116 kBProgress (4): 98/267 kB | 25/26 kB | 16/79 kB | 16/116 kBProgress (4): 98/267 kB | 26 kB | 16/79 kB | 16/116 kB   Progress (4): 102/267 kB | 26 kB | 16/79 kB | 16/116 kBProgress (4): 106/267 kB | 26 kB | 16/79 kB | 16/116 kBProgress (4): 111/267 kB | 26 kB | 16/79 kB | 16/116 kBProgress (4): 115/267 kB | 26 kB | 16/79 kB | 16/116 kBProgress (4): 115/267 kB | 26 kB | 20/79 kB | 16/116 kBProgress (4): 115/267 kB | 26 kB | 20/79 kB | 20/116 kBProgress (4): 119/267 kB | 26 kB | 20/79 kB | 20/116 kBProgress (4): 119/267 kB | 26 kB | 20/79 kB | 25/116 kBProgress (4): 119/267 kB | 26 kB | 25/79 kB | 25/116 kBProgress (4): 119/267 kB | 26 kB | 25/79 kB | 29/116 kBProgress (4): 123/267 kB | 26 kB | 25/79 kB | 29/116 kBProgress (4): 123/267 kB | 26 kB | 25/79 kB | 33/116 kBProgress (4): 123/267 kB | 26 kB | 29/79 kB | 33/116 kBProgress (4): 127/267 kB | 26 kB | 29/79 kB | 33/116 kBProgress (4): 127/267 kB | 26 kB | 33/79 kB | 33/116 kBProgress (4): 131/267 kB | 26 kB | 33/79 kB | 33/116 kBProgress (4): 135/267 kB | 26 kB | 33/79 kB | 33/116 kBProgress (4): 139/267 kB | 26 kB | 33/79 kB | 33/116 kBProgress (4): 143/267 kB | 26 kB | 33/79 kB | 33/116 kBProgress (4): 147/267 kB | 26 kB | 33/79 kB | 33/116 kBProgress (5): 147/267 kB | 26 kB | 33/79 kB | 33/116 kB | 2.8/211 kBProgress (5): 147/267 kB | 26 kB | 33/79 kB | 33/116 kB | 5.5/211 kBProgress (5): 147/267 kB | 26 kB | 33/79 kB | 33/116 kB | 8.3/211 kBProgress (5): 147/267 kB | 26 kB | 33/79 kB | 33/116 kB | 11/211 kB Progress (5): 147/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 152/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 156/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 160/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 164/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 168/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 172/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 176/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 180/267 kB | 26 kB | 33/79 kB | 33/116 kB | 14/211 kBProgress (5): 180/267 kB | 26 kB | 33/79 kB | 33/116 kB | 18/211 kBProgress (5): 180/267 kB | 26 kB | 33/79 kB | 33/116 kB | 22/211 kBProgress (5): 180/267 kB | 26 kB | 33/79 kB | 33/116 kB | 26/211 kBProgress (5): 180/267 kB | 26 kB | 33/79 kB | 33/116 kB | 30/211 kBProgress (5): 184/267 kB | 26 kB | 33/79 kB | 33/116 kB | 30/211 kBProgress (5): 188/267 kB | 26 kB | 33/79 kB | 33/116 kB | 30/211 kBProgress (5): 193/267 kB | 26 kB | 33/79 kB | 33/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 33/79 kB | 33/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 33/79 kB | 37/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 33/79 kB | 41/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 33/79 kB | 45/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 33/79 kB | 49/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 37/79 kB | 49/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 41/79 kB | 49/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 45/79 kB | 49/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 49/79 kB | 49/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 49/79 kB | 53/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 49/79 kB | 57/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 49/79 kB | 61/116 kB | 30/211 kBProgress (5): 197/267 kB | 26 kB | 49/79 kB | 66/116 kB | 30/211 kBProgress (5): 201/267 kB | 26 kB | 49/79 kB | 66/116 kB | 30/211 kBProgress (5): 205/267 kB | 26 kB | 49/79 kB | 66/116 kB | 30/211 kBProgress (5): 209/267 kB | 26 kB | 49/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 49/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 53/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 57/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 61/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 66/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 70/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 74/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 78/79 kB | 66/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 79 kB | 66/116 kB | 30/211 kB   Progress (5): 213/267 kB | 26 kB | 79 kB | 70/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 79 kB | 74/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 79 kB | 78/116 kB | 30/211 kBProgress (5): 213/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 217/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 221/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 225/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 229/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 233/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 238/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 242/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 246/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 250/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kBProgress (5): 254/267 kB | 26 kB | 79 kB | 82/116 kB | 30/211 kB                                                                Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-archiver/3.6.0/maven-archiver-3.6.0.jar (26 kB at 128 kB/s)
+Progress (4): 258/267 kB | 79 kB | 82/116 kB | 30/211 kBProgress (4): 258/267 kB | 79 kB | 82/116 kB | 34/211 kBProgress (4): 258/267 kB | 79 kB | 86/116 kB | 34/211 kBProgress (4): 258/267 kB | 79 kB | 86/116 kB | 38/211 kBProgress (4): 258/267 kB | 79 kB | 86/116 kB | 42/211 kBProgress (4): 262/267 kB | 79 kB | 86/116 kB | 42/211 kBProgress (4): 262/267 kB | 79 kB | 86/116 kB | 47/211 kBProgress (4): 262/267 kB | 79 kB | 90/116 kB | 47/211 kBProgress (4): 266/267 kB | 79 kB | 90/116 kB | 47/211 kBProgress (4): 266/267 kB | 79 kB | 94/116 kB | 47/211 kBProgress (4): 267 kB | 79 kB | 94/116 kB | 47/211 kB    Progress (4): 267 kB | 79 kB | 98/116 kB | 47/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 51/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 55/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 59/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 63/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 67/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 71/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 75/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 79/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 83/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 88/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 92/211 kBProgress (4): 267 kB | 79 kB | 98/116 kB | 96/211 kBProgress (4): 267 kB | 79 kB | 102/116 kB | 96/211 kBProgress (4): 267 kB | 79 kB | 106/116 kB | 96/211 kBProgress (4): 267 kB | 79 kB | 111/116 kB | 96/211 kBProgress (4): 267 kB | 79 kB | 115/116 kB | 96/211 kBProgress (4): 267 kB | 79 kB | 116 kB | 96/211 kB                                                     Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.4.0/plexus-io-3.4.0.jar (79 kB at 339 kB/s)
+Progress (3): 267 kB | 116 kB | 100/211 kBProgress (3): 267 kB | 116 kB | 104/211 kBProgress (3): 267 kB | 116 kB | 108/211 kBProgress (3): 267 kB | 116 kB | 112/211 kBProgress (3): 267 kB | 116 kB | 116/211 kBProgress (3): 267 kB | 116 kB | 120/211 kBProgress (3): 267 kB | 116 kB | 124/211 kBProgress (3): 267 kB | 116 kB | 128/211 kB                                          Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.4.2/plexus-utils-3.4.2.jar (267 kB at 1.1 MB/s)
+Progress (2): 116 kB | 133/211 kBProgress (2): 116 kB | 137/211 kBProgress (2): 116 kB | 141/211 kBProgress (2): 116 kB | 145/211 kBProgress (2): 116 kB | 149/211 kBProgress (2): 116 kB | 153/211 kBProgress (2): 116 kB | 157/211 kBProgress (2): 116 kB | 161/211 kB                                 Downloaded from central: https://repo.maven.apache.org/maven2/org/tukaani/xz/1.9/xz-1.9.jar (116 kB at 448 kB/s)
+Progress (1): 165/211 kBProgress (1): 169/211 kBProgress (1): 174/211 kBProgress (1): 178/211 kBProgress (1): 182/211 kBProgress (1): 186/211 kBProgress (1): 190/211 kBProgress (1): 194/211 kBProgress (1): 198/211 kBProgress (1): 202/211 kBProgress (1): 206/211 kBProgress (1): 210/211 kBProgress (1): 211 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.4.0/plexus-archiver-4.4.0.jar (211 kB at 696 kB/s)
+[INFO] Building jar: C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\target\spring-petclinic-3.2.0-SNAPSHOT.jar
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- spring-boot-maven-plugin:3.2.1:repackage (repackage) @ spring-petclinic ---
+[INFO] Replacing main artifact C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\target\spring-petclinic-3.2.0-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\target\spring-petclinic-3.2.0-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  31.157 s
+[INFO] Finished at: 2024-03-11T15:34:37+05:30
+[INFO] ------------------------------------------------------------------------
+Archiving artifacts
+Finished: SUCCESS

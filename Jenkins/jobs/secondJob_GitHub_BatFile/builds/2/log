@@ -1,0 +1,27 @@
+Started by user [8mha:////4DmDpZrw4zg1nGME64Jvwb0AAWl1qgTp5JRRCE/LpnpIAAAAoh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzeEgYx/dLi1CL9osSM0pzijMSi3EQjQyNLQwCo5cEwywAAAA==[0mRahul Sharma7
+Running as SYSTEM
+Building in workspace C:\Users\Rahul_Sharma7\.jenkins\workspace\secondJob_GitHub_BatFile
+The recommended git tool is: NONE
+No credentials specified
+ > git.exe rev-parse --resolve-git-dir C:\Users\Rahul_Sharma7\.jenkins\workspace\secondJob_GitHub_BatFile\.git # timeout=10
+Fetching changes from the remote Git repository
+ > git.exe config remote.origin.url https://github.com/frusteee/testJenkinsBatFile.git # timeout=10
+Fetching upstream changes from https://github.com/frusteee/testJenkinsBatFile.git
+ > git.exe --version # timeout=10
+ > git --version # 'git version 2.36.1.windows.1'
+ > git.exe fetch --tags --force --progress -- https://github.com/frusteee/testJenkinsBatFile.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git.exe rev-parse "refs/remotes/origin/main^{commit}" # timeout=10
+Checking out Revision 6dcaa1e1a2bd5e5ebe539ad8d0650d3c9b168cfd (refs/remotes/origin/main)
+ > git.exe config core.sparsecheckout # timeout=10
+ > git.exe checkout -f 6dcaa1e1a2bd5e5ebe539ad8d0650d3c9b168cfd # timeout=10
+Commit message: "Echo Name and Echo Param Name"
+ > git.exe rev-list --no-walk 6dcaa1e1a2bd5e5ebe539ad8d0650d3c9b168cfd # timeout=10
+[secondJob_GitHub_BatFile] $ cmd /c call C:\Users\RAHUL_~1\AppData\Local\Temp\jenkins13005154933428470642.bat
+
+C:\Users\Rahul_Sharma7\.jenkins\workspace\secondJob_GitHub_BatFile>cd src/test/java/org/example/TestNgTests 
+
+C:\Users\Rahul_Sharma7\.jenkins\workspace\secondJob_GitHub_BatFile\src\test\java\org\example\TestNgTests>echoName.bat
+
+C:\Users\Rahul_Sharma7\.jenkins\workspace\secondJob_GitHub_BatFile\src\test\java\org\example\TestNgTests>echo Hello Rahul Sharma 
+Hello Rahul Sharma
+Finished: SUCCESS

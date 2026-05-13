@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/BlueOceanJenkinsMultiBranch_main" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/TestNGMultiBranch_main" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/TestNG_DeclarativePipleline" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/TestNG_DeclarativePipleline@2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/ceanJenkinsMultiBranch_newBranch" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/eanJenkinsMultiBranch_newBranch1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/petClinic_DeclarativePipeline" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/petClinic_FreeStysle" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/petClinic_Pipeline" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/petClinic_Scripted_Pipeline" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Jenkins/workspace/secondJob_GitHub_BatFile" vcs="Git" />
+  </component>
+</project>

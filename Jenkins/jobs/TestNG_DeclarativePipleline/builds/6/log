@@ -1,0 +1,310 @@
+Started by user [8mha:////4DmDpZrw4zg1nGME64Jvwb0AAWl1qgTp5JRRCE/LpnpIAAAAoh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzeEgYx/dLi1CL9osSM0pzijMSi3EQjQyNLQwCo5cEwywAAAA==[0mRahul Sharma7
+Obtained Jenkinsfile from git https://github.com/frusteee/TestNG.git
+[8mha:////4Om5g+F3fblQ8WrgS+0z6hsBMNFHjqpOPaUY9KeeLz5nAAAAoh+LCAAAAAAAAP9tjTEOwjAQBM8BClpKHuFItIiK1krDC0x8GCfWnbEdkooX8TX+gCESFVvtrLSa5wtWKcKBo5UdUu8otU4GP9jS5Mixv3geZcdn2TIl9igbHBs2eJyx4YwwR1SwULBGaj0nRzbDRnX6rmuvydanHMu2V1A5c4MHCFXMWcf8hSnC9jqYxPTz/BXAFEIGsfuclm8zQVqFvQAAAA==[0m[Pipeline] Start of Pipeline
+[8mha:////4LOHsiRfpXX19Y9M5a6EjjrbS9+vOP2fc5uQyeVUT5a4AAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycohUghExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jduZBmjwAAAAA==[0m[Pipeline] node
+Running on [8mha:////4HEEBXiAUxysVjHlTEnx6CZCWKd8tapFPjGStrzkCHQTAAAAoR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz2EgZR/eT83ILSktQifY2k0sycEt3MPE19AHHxbH3KAAAA[0mJenkins in C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline
+[8mha:////4Mqma9Z7BjuKiM+82rb6ecJglS0iQTTy7fN3BTWfHLyZAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gA0xsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfoP95RwAAAAA==[0m[Pipeline] {
+[8mha:////4Dhoe8AEqQOER4V8knCXUDJ0mzBWdI8h7QqL6QnGLXozAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gQkxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jc09154wAAAAA==[0m[Pipeline] stage
+[8mha:////4ALJOpO1OGjEx9nRC8/+4bw2+smOAj9DWHD49Q2OLJ0+AAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0ggUxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jek7ggRwAAAAA==[0m[Pipeline] { (Declarative: Checkout SCM)
+[8mha:////4ErLlb+pO0Ngl7+Rp40qbz46fFSPtMZQV16bDnD3xo/wAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbaWGsbAmNJ0AWEZb8zwLrbuWJvJp3kLiJlZNMMm+a93rDOic4UbLcG+wdZu14DKOti0+U+lugiXu6ck2YKRguzSSpM+cFJRUDS1gDKwEbgzpQdmgLbIVXD9UGhba9lFS/o4DGdQM8gYlqLiqVL8wJdvexy4Q/z18BzLEA29ce4gfg7KmOvAAAAA==[0m[Pipeline] checkout
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+using credential 7050e0cd-7029-485c-b583-ffa088320d9e
+ > git.exe rev-parse --resolve-git-dir C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\.git # timeout=10
+Fetching changes from the remote Git repository
+ > git.exe config remote.origin.url https://github.com/frusteee/TestNG.git # timeout=10
+Fetching upstream changes from https://github.com/frusteee/TestNG.git
+ > git.exe --version # timeout=10
+ > git --version # 'git version 2.36.1.windows.1'
+using GIT_ASKPASS to set credentials 
+ > git.exe fetch --tags --force --progress -- https://github.com/frusteee/TestNG.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git.exe rev-parse "refs/remotes/origin/main^{commit}" # timeout=10
+Checking out Revision b3488957b3aa678bf05c8caa96ab6ed83bd47d26 (refs/remotes/origin/main)
+ > git.exe config core.sparsecheckout # timeout=10
+ > git.exe checkout -f b3488957b3aa678bf05c8caa96ab6ed83bd47d26 # timeout=10
+Commit message: "pom update"
+ > git.exe rev-list --no-walk 4ef3c4983a8bceb9b9645b7386e519043de8642a # timeout=10
+[8mha:////4Lok4KfwDVwD5p7Fo4+cjEhspeQ+38YRw3RVb56zjTwtAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbGRNjZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI6xADvU7j9Dg2gqvAAAAA==[0m[Pipeline] }
+[8mha:////4Ne4buCcT3iO8judZ6USLvT6iH9rHqPMW1fSce5H4htbAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQRbWRhjZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI6xADvU7j9J+wGOvAAAAA==[0m[Pipeline] // stage
+[8mha:////4Ci0W6ypI8W4CKJVq3DPwkHjrA0XVTWn37rQpaxB3n8TAAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQDEh2iorXc8AITG+PEugv2haTiRXyNPxCIRMVWOyut5vmCMic4UPKycdgGzHWQXez91ORAqb1EGmRDZ1kTZopOajdosu44oyZ2MEcUsFCwdFhHygE9w0o15m6qaNBXJ07TtldQBHuDBwg1mdkk/sKYYH3tbSb8ef4KYOwYxI6h2G4+x/INtuQqUcEAAAA=[0m[Pipeline] withEnv
+[8mha:////4AkCDZlfCCLVePd+OnPiZo+tO5xNs+rY8C2PDevPPjO9AAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycoiUzoiJNerCCUITQtLo/zZJSSdOxNW4Ay2VmPBg2Zas93pDGQOcKBjuNHYWY2t570czJ54pdDdPmTu68pYwkte80bkhpc9rbShpWFUw2AjYamw9RYsmwU44+ZCVl2iqSwrzdhTArBrgCYWYyUmG9C1TgP19VJHwx/kLgKlPwOrDYvXyLD8BobDcwgAAAA==[0m[Pipeline] {
+[8mha:////4Bepa0tsdITxNI3A08/5yv6rGIZXJ1qfNWj1MOBuIrOCAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUZUVMrFEWThCaEJJG/7dJSjpxIq7GHWipxIQHy7ZkvdcbqhjgRMEwp7GzGFvLej+aObFMobt5yszRlbWEkbxmQmdBSp/XKihpWFWUsOGw1dh6ihZNgh138iFrL9HUlxTm7cihtGqAJxR8JicZ0rdMAfb3UUXCH+cvAKY+Qdk0ix2WZ/UBbwyqm8IAAAA=[0m[Pipeline] stage
+[8mha:////4OB+nuB/DJVOFoCgNG1e6+VTeGMSiiOeGKtlolMslqiQAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUwIiYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLdfrbD/Cw+y7kUycIAAAA=[0m[Pipeline] { (Checkout)
+[8mha:////4HwONbnoR3P4vlAACWrnkXbOrTG/rQZT8bxqZmFV2AYoAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiBB2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwZyu3uU/vwBgq0rvS+AAAA[0m[Pipeline] git
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+using credential 7050e0cd-7029-485c-b583-ffa088320d9e
+ > git.exe rev-parse --resolve-git-dir C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\.git # timeout=10
+Fetching changes from the remote Git repository
+ > git.exe config remote.origin.url https://github.com/frusteee/TestNG.git # timeout=10
+Fetching upstream changes from https://github.com/frusteee/TestNG.git
+ > git.exe --version # timeout=10
+ > git --version # 'git version 2.36.1.windows.1'
+using GIT_ASKPASS to set credentials 
+ > git.exe fetch --tags --force --progress -- https://github.com/frusteee/TestNG.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git.exe rev-parse "refs/remotes/origin/main^{commit}" # timeout=10
+Checking out Revision b3488957b3aa678bf05c8caa96ab6ed83bd47d26 (refs/remotes/origin/main)
+ > git.exe config core.sparsecheckout # timeout=10
+ > git.exe checkout -f b3488957b3aa678bf05c8caa96ab6ed83bd47d26 # timeout=10
+ > git.exe branch -a -v --no-abbrev # timeout=10
+ > git.exe branch -D main # timeout=10
+ > git.exe checkout -b main b3488957b3aa678bf05c8caa96ab6ed83bd47d26 # timeout=10
+Commit message: "pom update"
+[8mha:////4DcB5Mz9WIErKrMuPjRDpQSOuR/G1/7eX8a+z7v3gUPqAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIihKgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrt/lO7N7BnLt++AAAA[0m[Pipeline] }
+[8mha:////4DwI4j6lahWN5mL3N1KgGPXp5Nybi+/jpx2TvjFNPKhXAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiKGgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrt/lO7N4glvS6+AAAA[0m[Pipeline] // stage
+[8mha:////4AzU9tFW1m/2VYJ58gS1AWBAJ3u7U5gr/K12bjlQHpPrAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUnRgQE2uUhROEJoSk0f9tkpJOnIircQdaKjHhwbItWe/1hioGOFEwzGnsLMbWst6PZk4sU+hunjJzdGUtYSSvmdBZkNLntQpKGlYVJWw4bDW2nqJFk2DHnXzI2ks09SWFeTtyKK0a4AkFn8lJhvQtU4D9fVSR8Mf5C4CpT1A2zWKH5Vl9ANydZ8vCAAAA[0m[Pipeline] stage
+[8mha:////4Jsg7hU39jG3rVOXom2SzMhrY6AO7mIi1oijK8JbTI+yAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUTCAhpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYJ8t5/tMD+LD0rlhNLCAAAA[0m[Pipeline] { (Set Maven Env)
+[8mha:////4Hf9kqIDxj8OfrqcJ+3sMjcM5T6B9B0Jnad1jYETdoD/AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiOhCiSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwZyu3uU/vwBr2eB0O+AAAA[0m[Pipeline] echo
+Setiing up Maven
+[8mha:////4CQv3+SxwMOAFJSRyQexQSLApbtewqeVQwxZYWwhhpTOAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUmJBQJ9aoCycITQhJo/9LkpJOnIircQcClZjwYNmWrPd8QRU8NOQ1swp7g6EzbHCjzokl8v3FUWKWzqwjDOQUa1VqSarjXFuKCmYVJSw4LBV2joJBHWHFrbiL2gnU9Sn6vB04lEbe4AEFz+QofPyWycP6OspA+OP8BcA0RCi3+2y7zedZvQF8icecwgAAAA==[0m[Pipeline] script
+[8mha:////4BwxGQXb2cglPiGxN+6nCd5E8sEimmgmeQBvb+y9+ivUAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUWBFT1ygLJwhNCGmj/8tPSjtxIq7GHWipxIQHy7ZkvdcbishwInaisdh6jLUXXejdlMRA3F4DDaKhi6gJIwUrlB0UGVstVVGysCjLYSVhbbEOFD26BBvZ6Icug0ZXnhNP21FC7s0dnpDJiZw0p28ZGba33kTCH+cvAMYuQX7Yzbafn8UHbGnGmsIAAAA=[0m[Pipeline] {
+[8mha:////4EcxwIYwK6sHYIzo9ZAbAJjqfUmbw1NDit0oUfa1GKUVAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIi0iIqWisNLzCJMXasO8d2cCpexNf4A4FIVGyx2tlmni9YxwBHDhqtot5QbA16N+p5YebQXx1ntHzBlimyU9io3HCnTgs2nBQsKUpYCdgoah1HQzrBVlh5l5WTpKtzCvN3EFCaboAHFGI2JxnSF6YAu9vYRaaf568AJu8TlHX9qf0ben/gNr4AAAA=[0m[Pipeline] }
+[8mha:////4E3ZQAm0Hp93ic8he2+LNPuofmOs0t4tuA/fQQ3+Dr3KAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKCoERUaS03vMDExjix7oztkFS8iK/xBwKRqNhitbPNPF+wTBGOHC22hjpHqXEYfG+nhQPH7uJ5wJbP2DAl9galGSRrU88oORuYU5SwELAy1HhOjmyGtWjVXVVeka1OOU7fQUDp9A0eUIjJnFXMXxgjbK69Tkw/z18BjCFkKHf7T23fSZy7ir4AAAA=[0m[Pipeline] // script
+[8mha:////4BBjnA2rFTLiSMQ3tRQs1l8tHZO9oKeu5uxSUvzFmc72AAAAph+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiEAUSSkVrueEFJjHGiXUXbAen4kV8jT9gEYmKLVY728zrDcvgoWZvsNPUWwqNxcGNJi9M7Pur44QdX7BhCuw0Sp0kt/o0o+SoYU5RwkLASlPjOFgyEdaiUw9VOUWmOkefv6OA0rZ3eEIhsjkqH78wedjcxjYw/Tx/BTANQ4Ryt8+1PXwAAHdIsr4AAAA=[0m[Pipeline] }
+[8mha:////4L/MzSD+jVoBmyvpln4KakljdsuGYsCAVZzFLbwNTGsqAAAAph+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIikBAFSkVrueEFJjHGiXUXbAen4kV8jT9gEYmKLVY728zrDcvgoWZvsNPUWwqNxcGNJi9M7Pur44QdX7BhCuw0Sp0kt/o0o+SoYU5RwkLASlPjOFgyEdaiUw9VOUWmOkefv6OA0rZ3eEIhsjkqH78wedjcxjYw/Tx/BTANQ4Ryt8+1PXwANLmr6b4AAAA=[0m[Pipeline] // stage
+[8mha:////4JJIJOOqzQ8dH9PD0VF1fLqVr3G+JKgio38dXwh3XRUvAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUZWBBTF2jLpwgNCEkjf4vSUo6cSKuxh0IVGLCg2Vbst7zBVXwcCSvmVU4GAy9YaObdE4skR8ujhKzdGY9YSCnWKdSR1K1S+0oKlhUlLDisFbYOwoGdYQNt+IuaidQ16fo83bgUBp5gwcUPJOj8PFbZg/b6yQD4Y/zFwDzGKFsmmy7/edZvQHkVNMxwgAAAA==[0m[Pipeline] stage
+[8mha:////4NJAX6L5qktlqGsgiv2kojcw/lxCz4f68sanU959+o5+AAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUYoABMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLku/1sh/lZfAAyQCqkwgAAAA==[0m[Pipeline] { (Initialize Suites)
+[8mha:////4ChArnh0gjK75TkMccsW6dMRJHETsGIgYIGkpuKg8wCwAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUYgEJMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLku/1sh/lZfAAnLfKUwgAAAA==[0m[Pipeline] parallel
+[8mha:////4HfITcTxx27v5MjbsczFjkA/yhfJoj5i94E0GXc+xTGZAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUwYKEOrFGXThBaEJIGv1fkpR04kRcjTsQqMSEB8u2ZL3nC6rgoSGvmVXYGwydYYMbdU4ske8vjhKzdGYdYSCnWKtSS1Id59pSVDCrKGHBYamwcxQM6ggrbsVd1E6grk/R5+3AoTTyBg8oeCZH4eO3TB7W11EGwh/nLwCmIUK53WfbbT7P6g04UC5NwgAAAA==[0m[Pipeline] { (Branch: RunRegression)
+[8mha:////4FZjcpIJy8IcIJF5w40ecqijPcEXxAApjVm9Cw/kKnCNAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUwIKEOrFGXThBaEJIGv1fkpR04kRcjTsQqMSEB8u2ZL3nC6rgoSGvmVXYGwydYYMbdU4ske8vjhKzdGYdYSCnWKtSS1Id59pSVDCrKGHBYamwcxQM6ggrbsVd1E6grk/R5+3AoTTyBg8oeCZH4eO3TB7W11EGwh/nLwCmIUK53WfbbT7P6g2dg3KGwgAAAA==[0m[Pipeline] { (Branch: RunSmoke)
+[8mha:////4EgGWhvz4FHZclKsc59xOSyVWNWWTicrVjwfKGaQyIuHAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUwYiYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLDbrb9/Cw+GVyAIcIAAAA=[0m[Pipeline] stage
+[8mha:////4J526QPfQcwPBO502Vtw4RPvBrDb6pnxY3fV3pfEmPn/AAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycohUoiNiYo26cILQhJA0+r9NUtKJE3E17kBLJSY8WLYl673eUMYAJwqGO42dxdha3vvRzIlnCt3NU+aOrrwljOQ1b3RuSOnzWhtKGlYVDDYCthpbT9GiSbATTj5k5SWa6pLCvB0FMKsGeEIhZnKSIX3LFGB/H1Uk/HH+AmDqE7D6sFi9PMsPfTawssIAAAA=[0m[Pipeline] { (RunRegression)
+[8mha:////4OKH1Zxiv50ZilxY5ldHzVhz29s8w18PtCBrP0hrCDQCAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUCDbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5Dvd7Md5mfxAcRgVzbCAAAA[0m[Pipeline] stage
+[8mha:////4GwgMyiBE+MJeSzQchuyLe+D+CDuv2shoxzh/qWzOY1bAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0ACbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5Dv9rMd5mfxASMfXIzCAAAA[0m[Pipeline] { (RunSmoke)
+[8mha:////4D4q/qrqZQ4mD0kRGPpHdAlOs0B7/1lvxBn8XkS4ddWyAAAApB+LCAAAAAAAAP9tjTESwiAURH/iWNhaeghSZMbGsbJlaDwBJogQ5n8CRFJ5Iq/mHUQzY+UWO/u2ec8XrGOAIwXNrMLBYOwM827SZbFMYbg6yszShXWEkZxiQmVBvTotKCgpWFLVsOKwUdg5igZ1gi238i4bJ1E35xTKd+BQm36EB1S8mJMM6QtzgN1t6iPhz/NXALNPULftp/b+DZsFOYe+AAAA[0m[Pipeline] bat
+[8mha:////4Fp81wQYFtJ2QODLKOSXYkoyZOEbRLLrWiXpF+9ay2smAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSIESBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDhnK7+9Q+vAHgAfL9vgAAAA==[0m[Pipeline] bat
+
+C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline>mvn test -P Regression 
+
+C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline>mvn test -P Smoke 
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.example:TestNG >-------------------------
+[INFO] Building TestNG 1.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ TestNG ---
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.example:TestNG >-------------------------
+[INFO] Building TestNG 1.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ TestNG ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\src\main\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.0:compile (default-compile) @ TestNG ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\src\main\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.0:compile (default-compile) @ TestNG ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1 source file to C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\target\classes
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:testResources (default-testResources) @ TestNG ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\src\test\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.0:testCompile (default-testCompile) @ TestNG ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 11 source files to C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\target\test-classes
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:testResources (default-testResources) @ TestNG ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\src\test\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.0:testCompile (default-testCompile) @ TestNG ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 11 source files to C:\Users\Rahul_Sharma7\.jenkins\workspace\TestNG_DeclarativePipleline\target\test-classes
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.22.1:test (default-test) @ TestNG ---
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.22.1:test (default-test) @ TestNG ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+::::::Starting tests in Class SubtractionTests
+::::::Starting tests in Class AdditionTests
+::::::Starting tests in Class AdditionTests
+Starting test addTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test paramAddTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test paramAddTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test addTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test addTest==>> Thread : TestNG-test=CalculatorTests-1
+::::::Starting tests in Class SubtractionTests
+Executed test addTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test paramSubtractTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Executed all tests in Class AdditionTests
+Executed test paramSubtractTest==>> Thread : TestNG-test=CalculatorTests-2
+Starting test subtractTest==>> Thread : TestNG-test=CalculatorTests-1
+::::::Starting tests in Class MultiplicationTests
+Starting test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test subtractTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test subtractTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test subtractTest==>> Thread : TestNG-test=CalculatorTests-1
+::::::Executed all tests in Class SubtractionTests
+Starting test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+Starting test paramMulitplyTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Starting tests in Class DivisionTests
+Executed test paramMulitplyTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test divideByZeroTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Executed all tests in Class MultiplicationTests
+Starting test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test divideByZeroTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test paramDivisionTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test paramDivisionTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Starting tests in Class AdvancedTests
+Starting test cubeTest==>> Thread : TestNG-test=CalculatorTests-1
+::::::Executed all tests in Class DivisionTests
+Starting test paramCubeTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test cubeTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test paramSquareRootTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test paramCubeTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test paramSquareRootTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test paramSquareTest==>> Thread : TestNG-test=CalculatorTests-2
+Starting test squareRootTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test paramSquareTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test squareRootTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test squareTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test squareTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Executed all tests in Class AdvancedTests
+PASSED: addTest(-3, 4)
+PASSED: paramDivisionTest("10&2")
+PASSED: multiplyTest(5, 2)
+PASSED: divisionTest(10, 2)
+PASSED: cubeTest
+PASSED: paramCubeTest("2")
+PASSED: paramMulitplyTest("10&2")
+PASSED: addTest(1, 2)
+PASSED: squareRootTest
+PASSED: paramAddTest("10&2")
+PASSED: divisionTest(-13, -4)
+PASSED: paramSquareTest("2")
+PASSED: subtractTest(-3, -4)
+PASSED: divideByZeroTest
+PASSED: paramSubtractTest("10&2")
+PASSED: paramSquareRootTest("2")
+PASSED: multiplyTest(-3, -4)
+PASSED: squareTest
+PASSED: subtractTest(5, 2)
+
+===============================================
+    CalculatorTests
+    Tests run: 15, Failures: 0, Skips: 0
+===============================================
+
+Starting test addTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test subtractTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test subtractTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test addTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test subtractTest==>> Thread : TestNG-test=CalculatorTests-2
+Starting test addTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test subtractTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test addTest==>> Thread : TestNG-test=CalculatorTests-1
+::::::Executed all tests in Class SubtractionTests
+::::::Executed all tests in Class AdditionTests
+::::::Starting tests in Class MultiplicationTests
+Starting test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Starting tests in Class DivisionTests
+Executed test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+Starting test divideByZeroTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test divideByZeroTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test multiplyTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Executed all tests in Class MultiplicationTests
+Starting test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+::::::Starting tests in Class AdvancedTests
+Starting test cubeTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+Starting test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test cubeTest==>> Thread : TestNG-test=CalculatorTests-2
+Starting test squareRootTest==>> Thread : TestNG-test=CalculatorTests-2
+Executed test divisionTest==>> Thread : TestNG-test=CalculatorTests-1
+Executed test squareRootTest==>> Thread : TestNG-test=CalculatorTests-2
+Starting test squareTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Executed all tests in Class DivisionTests
+Executed test squareTest==>> Thread : TestNG-test=CalculatorTests-2
+::::::Executed all tests in Class AdvancedTests
+PASSED: divisionTest(-13, -4)
+PASSED: squareTest
+PASSED: subtractTest(-3, -4)
+PASSED: addTest(1, 2)
+PASSED: divideByZeroTest
+PASSED: multiplyTest(5, 2)
+PASSED: subtractTest(5, 2)
+PASSED: addTest(-3, 4)
+PASSED: squareRootTest
+PASSED: multiplyTest(-3, -4)
+PASSED: cubeTest
+PASSED: divisionTest(10, 2)
+
+===============================================
+    CalculatorTests
+    Tests run: 8, Failures: 0, Skips: 0
+===============================================
+
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.694 s - in TestSuite
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.7 s - in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.911 s
+[INFO] Finished at: 2024-03-12T15:47:52+05:30
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.938 s
+[INFO] Finished at: 2024-03-12T15:47:52+05:30
+[INFO] ------------------------------------------------------------------------
+[8mha:////4NLzE5ea+7m1XM7juzmvFfTDkyb11zhKJNsW4nktQQZ2AAAApB+LCAAAAAAAAP9tjTESwiAURH/iWNhaeghSpHHGsbJlaDwBJogQ5n8CRFJ5Iq/mHUQzY+UWO/u2ec8XrGOAIwXNrMLBYOwM827SZbFMYbg6yszShXWEkZxiQmVBvTotKCgpWFLVsOKwUdg5igZ1gi238i4bJ1E35xTKd+BQm36EB1S8mJMM6QtzgN1t6iPhz/NXALP3Cep2/6n2DcUHGca+AAAA[0m[Pipeline] }
+[8mha:////4KoLsp0N3JXq5Eyg1Hq69Et64Xe7+EeGnl0tTeJ2AFhUAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiQYUQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrd/lPbN/bkQnq+AAAA[0m[Pipeline] // stage
+[8mha:////4HQfuTSmujaxEI/CVCZmmyQiUFEjXPNmoz/MWBd0lkf0AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOISCTpEldZKwwtMbIwT687YDknFi/gaf8AiEhVbrHa2mdcb1jHAiYPBXtNgKXYWvRtNXjhxGK6OJ+z5gh1TZKex1VPLSjcLtpw0LClKWAnYaOocR0smwVb08iErJ8lU5xTydxRQWnWHJxQim5MM6QtzgN1tVJHp5/krgNn7BOWhzrWvP5zq5Ha+AAAA[0m[Pipeline] }
+[8mha:////4JuC1jWj1sQ6RjiYdwr/N16muxFqKIi85OzFplubUd76AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiBFQoFa3lhheYxBgn1l2wHZyKF/E1/oBFJCq2WO1sM683LIOHmr3BTlNvKTQWBzeavDCx76+OE3Z8wYYpsNModZLc6tOMkqOGOUUJCwErTY3jYMlEWItOPVTlFJnqHH3+jgJK297hCYXI5qh8/MLkYXMb28D08/wVwDQMEcr9Ntfu8AG2zdLNvgAAAA==[0m[Pipeline] }
+[8mha:////4AQD52R37Ot93o4G14a6bMc2B0Tg4qPogtsRXM4T1/J8AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiQTpEldZKwwtMbIwT687YDknFi/gaf8AiEhVbrHa2mdcb1jHAiYPBXtNgKXYWvRtNXjhxGK6OJ+z5gh1TZKex1VPLSjcLtpw0LClKWAnYaOocR0smwVb08iErJ8lU5xTydxRQWnWHJxQim5MM6QtzgN1tVJHp5/krgNn7BGW9z3WoP46PQTy+AAAA[0m[Pipeline] // stage
+[8mha:////4KmuXlEwkMJosP/I/43iimEWAJxPybfVh/eykkKVD/fYAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPMIRCh2iSmul4QUmPowT687YDknFi/gaf8AiEhVbrHa2mdcb1jHAiYMRPdJgKXZWeDeavMTEYbg6nkTPF9ExRXYoWpxa1tgs2HJCWFKUsJKwQeocR0smwVb26qEqp8hU5xTyd5RQWn2HJxQym5MK6QtzgN1t1JHp5/krgNn7BOWhzlXvP6Sod4e+AAAA[0m[Pipeline] }
+[8mha:////4HnHQtfLv6oBZZXUP6b1qpurCvGhCMTdUvE9PaYtcC3FAAAAph+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPMKRUAokRJXWSsMLTHwYJ9adsR2SihfxNf6ARSQqtljtbDOvN6xjgBMHI3qkwVLsrPBuNHmJicNwdTyJni+iY4rsULQ4tayxWbDlhLCkKGElYYPUOY6WTIKt7NVDVU6Rqc4p5O8oobT6Dk8oZDYnFdIX5gC726gj08/zVwCz9wnKus61P3wA+RG1+r4AAAA=[0m[Pipeline] // parallel
+[8mha:////4As7KSUybpHtqaKHGbrUy99Vyyp2RMtRzCnGNf2OJ4lqAAAAph+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiIRAFSkVrueEFJjHGiXUXbAen4kV8jT9gEYmKLVY728zrDcvgoWZvsNPUWwqNxcGNJi9M7Pur44QdX7BhCuw0Sp0kt/o0o+SoYU5RwkLASlPjOFgyEdaiUw9VOUWmOkefv6OA0rZ3eEIhsjkqH78wedjcxjYw/Tx/BTANQ4Ryt8+1PXwAzd9Wob4AAAA=[0m[Pipeline] }
+[8mha:////4Bc6U2LdU/0Nmf1mqCLvehFQwgj3gbdt2Dh9nKIijkVBAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiIZQGUaW10vACExvjxLoztkNS8SK+xh+wiETFFqudbeb1hnUMcOJgsNc0WIqdRe9GkxdOHIar4wl7vmDHFNlpbPXUstLNgi0nDUuKElYCNpo6x9GSSbAVvXzIykky1TmF/B0FlFbd4QmFyOYkQ/rCHGB3G1Vk+nn+CmD2PkF5qHPt6w/1ncVQvgAAAA==[0m[Pipeline] // stage
+[8mha:////4AAmEIHxtDuuirazgNvRFVpMlvz1DUk0S91jVA5dHdlQAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUlZAYEFPXqAsnCE0ISaP/S5KSTpyIq3EHApWY8GDZlqz3fEEVPBzJa2YVDgZDb9joJp0TS+SHi6PELJ1ZTxjIKdap1JFU7VI7igoWFSWsOKwV9o6CQR1hw624i9oJ1PUp+rwdOJRG3uABBc/kKHz8ltnD9jrJQPjj/AXAPEYomybbbv95Vm97sl+ZwgAAAA==[0m[Pipeline] stage
+[8mha:////4MqWawwD9yYWIme41IW7tjjEGjpg7wJODmJe5rAC+Ou5AAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0QQIJMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLku/1sh/lZfAD9vR8YwgAAAA==[0m[Pipeline] { (Send Notifcation)
+[8mha:////4MLJZBQ5ajPNq/vCgCKtCTj44UrVOmHBboZ0pj6E9DPxAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOLSUIAQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHNzJSLA2+AAAA[0m[Pipeline] emailext
+Sending email to: jenkins21291@gmail.com
+[8mha:////4K4/9eIOTOxu1VF9UK2r0BBreTMOYJZsWB4F8oAvFJdAAAAAph+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJCARISSkVrueEFJjHGiXUXbAen4kV8jT9gEYmKLVY728zrDcvgoWZvsNPUWwqNxcGNJi9M7Pur44QdX7BhCuw0Sp0kt/o0o+SoYU5RwkLASlPjOFgyEdaiUw9VOUWmOkefv6OA0rZ3eEIhsjkqH78wedjcxjYw/Tx/BTANQ4Ryv821O3wA3f8Jkb4AAAA=[0m[Pipeline] }
+[8mha:////4Be3rk3wuboalgUPWJ9b6lLCb0Ab0Q+OdOq+3Ey4wadjAAAAph+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiJBAFSkVrueEFJjHGiXUXbAen4kV8jT9gEYmKLVY728zrDcvgoWZvsNPUWwqNxcGNJi9M7Pur44QdX7BhCuw0Sp0kt/o0o+SoYU5RwkLASlPjOFgyEdaiUw9VOUWmOkefv6OA0rZ3eEIhsjkqH78wedjcxjYw/Tx/BTANQ4Ryv821O3wA6THqyr4AAAA=[0m[Pipeline] // stage
+[8mha:////4D+Svc1MX7/yDnYNHTZKaGhuetjQDFxj4VqXf0gydX1FAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKiIFEhqrRWGl5gYmOcWHfGdkgqXsTX+AMWkajYYrWzzbzesI4BThwM9poGS7Gz6N1o8sKJw3B1PGHPF+yYIjuNrZ5aVrpZsOWkYUlRwkrARlPnOFoyCbailw9ZOUmmOqeQv6OA0qo7PKEQ2ZxkSF+YA+xuo4pMP89fAczeJygP+1x1/QE3EmrYvgAAAA==[0m[Pipeline] }
+[8mha:////4LCpEyNpujOpcOzPp+nkoRlQpPC6UsaD0Bnb7FRLxEiMAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOICQlQoFa3lhheYxBgn1l2wHZyKF/E1/oBFJCq2WO1sM683LIOHmr3BTlNvKTQWBzeavDCx76+OE3Z8wYYpsNModZLc6tOMkqOGOUUJCwErTY3jYMlEWItOPVTlFJnqHH3+jgJK297hCYXI5qh8/MLkYXMb28D08/wVwDQMEcrDPtdu+wEE8TFkvgAAAA==[0m[Pipeline] // withEnv
+[8mha:////4KDy+JtBM6VR9TeG1OIiikdawl9OnbhgP08jmVH0leLLAAAAoh+LCAAAAAAAAP9tjTESgjAQRT84FraWHiI0WDlWthkaTxAhxkBmF5NFqDyRV/MOMjJj5a/+e817vbFOEUeOTrWWOk+p9qoPg5ufGjl218CjavmiaqbEwarKjhU39rRgxWKxLMux0thYqgMnT06w1a15mCIYcsVZ4uwOGrlv7ngi03NZTJQvTBG729Akpl/nbwBT3wvyfSnIyg9Tz1S8vQAAAA==[0m[Pipeline] }
+[8mha:////4OoCCTNN8Usl1bjl8RHo8IO/qTOId6pb10PnKFdET3QMAAAAox+LCAAAAAAAAP9tjTESgjAQRT84FraWHiIUDpVjZZuh8QQRYgxkdjFZhMoTeTXvICMzVv7qv9e81xvrFHHk6FRrqfOUaq/6MLj5qZFjdw08qpYvqmZKHKyq7FhxY08LViwWy7IcK42NpTpw8uQEW92ahymCIVecJc7uoJH75o4nMj2XxUT5whSxuw1NYvp1/gYw9b0gL0tBtv8AQHNQH70AAAA=[0m[Pipeline] // node
+[8mha:////4N+FDj5UEbn5+w37pIcpipIDG0ghSW3fm3UEJ8YR4k06AAAApB+LCAAAAAAAAP9tjTEOwjAQBDdBFLSUPMKRkKBBVLRWGl5gEmOcWHfBvpBUvIiv8QciIlGx1c4083pjmSKOHJ1qLLWeUuVVF3o3PTVwbK+BB9XwRVVMiYNVpR1Kru1pxpLFYl6WY6GxslQFTp6cYK0b8zBFMOSKs8TJHTRyX9/xRKanspgoXxgjNre+Tky/zt8Axq4T5Lu9INt+AAY59y+9AAAA[0m[Pipeline] End of Pipeline
+Finished: SUCCESS

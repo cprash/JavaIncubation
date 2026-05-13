@@ -1,0 +1,8 @@
+BlueOceanJenkinsMultiBranch/main
+BlueOceanJenkinsMultiBranch_main
+BlueOceanJenkinsMultiBranch/newBranch
+ceanJenkinsMultiBranch_newBranch
+BlueOceanJenkinsMultiBranch/newBranch1
+eanJenkinsMultiBranch_newBranch1
+TestNGMultiBranch/main
+TestNGMultiBranch_main

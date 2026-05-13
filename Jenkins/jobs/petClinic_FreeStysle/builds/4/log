@@ -1,0 +1,123 @@
+Started by user [8mha:////4DmDpZrw4zg1nGME64Jvwb0AAWl1qgTp5JRRCE/LpnpIAAAAoh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzeEgYx/dLi1CL9osSM0pzijMSi3EQjQyNLQwCo5cEwywAAAA==[0mRahul Sharma7
+Running as SYSTEM
+Building in workspace C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle
+The recommended git tool is: NONE
+No credentials specified
+ > git.exe rev-parse --resolve-git-dir C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\.git # timeout=10
+Fetching changes from the remote Git repository
+ > git.exe config remote.origin.url https://github.com/frusteee/spring-petclinic.git # timeout=10
+Fetching upstream changes from https://github.com/frusteee/spring-petclinic.git
+ > git.exe --version # timeout=10
+ > git --version # 'git version 2.36.1.windows.1'
+ > git.exe fetch --tags --force --progress -- https://github.com/frusteee/spring-petclinic.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git.exe rev-parse "refs/remotes/origin/main^{commit}" # timeout=10
+Checking out Revision 516722647ae474746a84c197127e323135907d57 (refs/remotes/origin/main)
+ > git.exe config core.sparsecheckout # timeout=10
+ > git.exe checkout -f 516722647ae474746a84c197127e323135907d57 # timeout=10
+Commit message: "Gradle wrapper files should have correct line endings"
+ > git.exe rev-list --no-walk 516722647ae474746a84c197127e323135907d57 # timeout=10
+[petClinic_FreeStysle] $ cmd.exe /C "mvn clean compile && exit %%ERRORLEVEL%%"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 3.2.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-clean-plugin:3.3.2:clean (default-clean) @ spring-petclinic ---
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-enforcer-plugin:3.4.1:enforce (enforce-java) @ spring-petclinic ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- spring-javaformat-maven-plugin:0.0.40:validate (default) @ spring-petclinic ---
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) @ spring-petclinic ---
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- jacoco-maven-plugin:0.8.11:prepare-agent (default) @ spring-petclinic ---
+[INFO] argLine set to -javaagent:C:\\Users\\Rahul_Sharma7\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.11\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\Users\\Rahul_Sharma7\\.jenkins\\workspace\\petClinic_FreeStysle\\target\\jacoco.exec
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- git-commit-id-maven-plugin:6.0.0:revision (default) @ spring-petclinic ---
+[INFO] dotGitDirectory 'C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\.git'
+[INFO] Collected git.build.user.name with value Rahul Sharma
+[INFO] Collected git.build.user.email with value Rahul_Sharma7@epam.com
+[INFO] Using environment variable based branch name. GIT_BRANCH = origin/main
+[INFO] Collected git.branch with value origin/main
+[INFO] --always = true
+[INFO] --dirty = -dirty
+[INFO] --abbrev = 7
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] evalCommit is [516722647ae474746a84c197127e323135907d57]
+[INFO] Collected git.commit.id.describe with value 5167226
+[INFO] Collected git.commit.id.describe-short with value 5167226
+[INFO] Collected git.commit.id with value 516722647ae474746a84c197127e323135907d57
+[INFO] Collected git.commit.id.abbrev with value 5167226
+[INFO] Collected git.dirty with value false
+[INFO] Collected git.commit.user.name with value Maksim Sasnouski
+[INFO] Collected git.commit.user.email with value qeeqez@gmail.com
+[INFO] Collected git.commit.message.full with value Gradle wrapper files should have correct line endings
+[INFO] Collected git.commit.message.short with value Gradle wrapper files should have correct line endings
+[INFO] Collected git.commit.time with value 2024-02-29T20:05:20+0530
+[INFO] Collected git.commit.author.time with value 2024-02-29T15:45:20+0530
+[INFO] Collected git.commit.committer.time with value 2024-02-29T15:45:20+0530
+[INFO] Collected git.remote.origin.url with value https://github.com/frusteee/spring-petclinic.git
+[INFO] Collected git.tags with value 
+[INFO] evalCommit is [516722647ae474746a84c197127e323135907d57]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.name with value 
+[INFO] evalCommit is [516722647ae474746a84c197127e323135907d57]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.commit.count with value 
+[INFO] Collected git.total.commit.count with value 893
+[INFO] Collected git.local.branch.ahead with value NO_REMOTE
+[INFO] Collected git.local.branch.behind with value NO_REMOTE
+[INFO] Collected git.build.time with value 2023-05-10T13:12:50+0530
+[INFO] Collected git.build.version with value 3.2.0-SNAPSHOT
+[INFO] Collected git.build.host with value EPINGUGW0218
+[INFO] Collected git.build.number with value 4
+[INFO] including property 'git.tags' in results
+[INFO] including property 'git.build.version' in results
+[INFO] including property 'git.branch' in results
+[INFO] including property 'git.build.host' in results
+[INFO] including property 'git.build.number' in results
+[INFO] including property 'git.commit.id' in results
+[INFO] including property 'git.commit.user.email' in results
+[INFO] including property 'git.local.branch.behind' in results
+[INFO] including property 'git.commit.author.time' in results
+[INFO] including property 'git.build.user.name' in results
+[INFO] including property 'git.dirty' in results
+[INFO] including property 'git.closest.tag.commit.count' in results
+[INFO] including property 'git.commit.user.name' in results
+[INFO] including property 'git.commit.id.abbrev' in results
+[INFO] including property 'git.commit.id.describe-short' in results
+[INFO] including property 'git.total.commit.count' in results
+[INFO] including property 'git.commit.id.describe' in results
+[INFO] including property 'git.build.user.email' in results
+[INFO] including property 'git.commit.message.short' in results
+[INFO] including property 'git.commit.committer.time' in results
+[INFO] including property 'git.closest.tag.name' in results
+[INFO] including property 'git.local.branch.ahead' in results
+[INFO] including property 'git.commit.time' in results
+[INFO] including property 'git.build.time' in results
+[INFO] including property 'git.commit.message.full' in results
+[INFO] including property 'git.remote.origin.url' in results
+[INFO] Writing properties file [C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_FreeStysle\target\classes\git.properties] (for project petclinic)...
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- spring-boot-maven-plugin:3.2.1:build-info (default) @ spring-petclinic ---
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ spring-petclinic ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 43 resources from src\main\resources to target\classes
+[INFO] 
+[8mha:////4C+/ocxaF/k1WavLZNUv2JQp8UdGECJNN7R+ZJNwrDj9AAAAYB+LCAAAAAAAAP9b85aBtbiIQSmjNKU4P0+vJLE4u1gvPjexLDVPzxdEGvvmZ+X75Zek2mxOX+vh68DGxMBQUcQgBdWQnJ9XnJ+TqucMoUEKGSCAEaSwAAAn9LoiYAAAAA==[0m[INFO] --- maven-compiler-plugin:3.11.0:compile (default-compile) @ spring-petclinic ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 24 source files with javac [debug release 17] to target\classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.779 s
+[INFO] Finished at: 2024-03-11T15:32:31+05:30
+[INFO] ------------------------------------------------------------------------
+Finished: SUCCESS

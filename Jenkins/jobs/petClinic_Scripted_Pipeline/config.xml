@@ -1,0 +1,31 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<flow-definition plugin="workflow-job@1400.v7fd111b_ec82f">
+  <actions/>
+  <description>Pet clinic pipeline script</description>
+  <keepDependencies>false</keepDependencies>
+  <properties/>
+  <definition class="org.jenkinsci.plugins.workflow.cps.CpsFlowDefinition" plugin="workflow-cps@3883.vb_3ff2a_e3eea_f">
+    <script>
+node {
+    stage(&apos;Git Checkout&apos;) {
+    git branch: &apos;main&apos;, url: &apos;https://github.com/frusteee/spring-petclinic.git&apos;
+}
+stage(&apos;Set Maven Env&apos;) {
+    env.PATH = &quot;C:/apache-maven-3.8.5/bin;c:\\Windows\\System32&quot;
+}
+stage(&apos;Clean Test Package&apos;) {
+    bat &apos;mvn clean package&apos;
+}
+stage(&apos;Archive Jar&apos;) {
+    archive &apos;target/*.jar&apos;
+}
+stage(&apos;Send Notification&apos;){
+   emailext body: &apos;Build Successful&apos;, subject: &apos;petClinic_ScriptedPipeline&apos;, to: &apos;jenkins21291@gmail.com&apos;
+}
+}
+</script>
+    <sandbox>true</sandbox>
+  </definition>
+  <triggers/>
+  <disabled>false</disabled>
+</flow-definition>

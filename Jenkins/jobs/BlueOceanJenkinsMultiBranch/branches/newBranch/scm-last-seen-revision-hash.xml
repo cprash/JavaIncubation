@@ -1,0 +1,7 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<jenkins.plugins.git.AbstractGitSCMSource_-SCMRevisionImpl plugin="git@5.2.1">
+  <head class="org.jenkinsci.plugins.github_branch_source.BranchSCMHead" plugin="github-branch-source@1772.va_69eda_d018d4">
+    <name>newBranch</name>
+  </head>
+  <hash>e78d3bc5632b7c77b6a3aed712ad768374dca6e6</hash>
+</jenkins.plugins.git.AbstractGitSCMSource_-SCMRevisionImpl>

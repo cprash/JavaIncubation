@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="APITesting_RestAssured" />
+        <module name="Java8" />
+        <module name="TestNG" />
+        <module name="DesignPatterns" />
+        <module name="Module1_OOConcepts" />
+        <module name="OOPSConcepts" />
+        <module name="Collections" />
+        <module name="CoreJava" />
+        <module name="BDDWebDriverHomeTasks" />
+        <module name="MavenSerenityHomeTask" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

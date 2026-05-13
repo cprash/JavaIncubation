@@ -1,0 +1,44 @@
+Started at Tue Mar 12 14:29:51 IST 2024
+Processing firstJob_echoName
+Offering firstJob_echoName to Project Build Discarder
+Processing firstParametrizedJob_EchoName
+Offering firstParametrizedJob_EchoName to Project Build Discarder
+Processing petClinic_DeclarativePipeline
+Offering petClinic_DeclarativePipeline to Project Build Discarder
+Processing petClinic_FreeStysle
+Offering petClinic_FreeStysle to Project Build Discarder
+Processing petClinic_Scripted_Pipeline
+Offering petClinic_Scripted_Pipeline to Project Build Discarder
+Processing secondJob_GitHub_BatFile
+Offering secondJob_GitHub_BatFile to Project Build Discarder
+Processing BlueOceanJenkinsMultiBranch/main
+Offering BlueOceanJenkinsMultiBranch/main to Project Build Discarder
+Processing BlueOceanJenkinsMultiBranch/newBranch
+Offering BlueOceanJenkinsMultiBranch/newBranch to Project Build Discarder
+Processing BlueOceanJenkinsMultiBranch/newBranch1
+Offering BlueOceanJenkinsMultiBranch/newBranch1 to Project Build Discarder
+Finished at Tue Mar 12 14:29:51 IST 2024. 11ms
+Started at Tue Mar 12 15:29:51 IST 2024
+Processing firstJob_echoName
+Offering firstJob_echoName to Project Build Discarder
+Processing firstParametrizedJob_EchoName
+Offering firstParametrizedJob_EchoName to Project Build Discarder
+Processing petClinic_DeclarativePipeline
+Offering petClinic_DeclarativePipeline to Project Build Discarder
+Processing petClinic_FreeStysle
+Offering petClinic_FreeStysle to Project Build Discarder
+Processing petClinic_Scripted_Pipeline
+Offering petClinic_Scripted_Pipeline to Project Build Discarder
+Processing secondJob_GitHub_BatFile
+Offering secondJob_GitHub_BatFile to Project Build Discarder
+Processing TestNG_DeclarativePipleline
+Offering TestNG_DeclarativePipleline to Project Build Discarder
+Processing TestNGMultiBranch/main
+Offering TestNGMultiBranch/main to Project Build Discarder
+Processing BlueOceanJenkinsMultiBranch/main
+Offering BlueOceanJenkinsMultiBranch/main to Project Build Discarder
+Processing BlueOceanJenkinsMultiBranch/newBranch
+Offering BlueOceanJenkinsMultiBranch/newBranch to Project Build Discarder
+Processing BlueOceanJenkinsMultiBranch/newBranch1
+Offering BlueOceanJenkinsMultiBranch/newBranch1 to Project Build Discarder
+Finished at Tue Mar 12 15:29:51 IST 2024. 0ms

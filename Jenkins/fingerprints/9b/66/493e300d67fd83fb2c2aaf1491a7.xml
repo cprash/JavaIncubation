@@ -1,0 +1,23 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<fingerprint>
+  <timestamp>2024-03-11 19:07:07.632 UTC</timestamp>
+  <md5sum>9b66493e300d67fd83fb2c2aaf1491a7</md5sum>
+  <fileName>Credential id=7050e0cd-7029-485c-b583-ffa088320d9e name=frusteee/******</fileName>
+  <usages>
+    <entry>
+      <string>TestNG_DeclarativePipleline</string>
+      <ranges>2-6</ranges>
+    </entry>
+    <entry>
+      <string>petClinic_DeclarativePipeline</string>
+      <ranges>12-16</ranges>
+    </entry>
+  </usages>
+  <facets>
+    <com.cloudbees.plugins.credentials.fingerprints.ItemCredentialsFingerprintFacet plugin="credentials@1337.v60b_d7b_c7b_c9f">
+      <timestamp>1710238662781</timestamp>
+      <itemFullName>TestNG_DeclarativePipleline</itemFullName>
+      <timestamp0>1710238262060</timestamp0>
+    </com.cloudbees.plugins.credentials.fingerprints.ItemCredentialsFingerprintFacet>
+  </facets>
+</fingerprint>

@@ -1,0 +1,767 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<result plugin="junit@1259.v65ffcef24a_88">
+  <suites>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.MySqlIntegrationTests.xml</file>
+      <name>org.springframework.samples.petclinic.MySqlIntegrationTests</name>
+      <duration>0.012</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.012</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.0</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.MySqlIntegrationTests</className>
+          <testName>testFindAll</testName>
+          <skipped>true</skipped>
+          <skippedMessage>disabledWithoutDocker is true and Docker is not available</skippedMessage>
+          <properties/>
+          <stdout>00:51:17.402 [main] INFO org.testcontainers.dockerclient.DockerMachineClientProviderStrategy -- docker-machine executable was not found on PATH ([C:/apache-maven-3.8.5/bin, c:\Windows\System32])
+00:51:17.402 [main] ERROR org.testcontainers.dockerclient.DockerClientProviderStrategy -- Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.0</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.MySqlIntegrationTests</className>
+          <testName>testOwnerDetails</testName>
+          <skipped>true</skipped>
+          <skippedMessage>disabledWithoutDocker is true and Docker is not available</skippedMessage>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.PetClinicIntegrationTests.xml</file>
+      <name>org.springframework.samples.petclinic.PetClinicIntegrationTests</name>
+      <duration>6.424</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>6.424</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.174</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.PetClinicIntegrationTests</className>
+          <testName>testFindAll</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:23.114+05:30  INFO 9664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.PetClinicIntegrationTests]: PetClinicIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-12T00:51:23.131+05:30  INFO 9664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org
+...[truncated 4235 chars]...
+2T00:51:28.960+05:30  INFO 9664 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoint(s) beneath base path &apos;/actuator&apos;
+2024-03-12T00:51:29.066+05:30  INFO 9664 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 63014 (http) with context path &apos;&apos;
+2024-03-12T00:51:29.075+05:30  INFO 9664 --- [           main] o.s.s.p.PetClinicIntegrationTests        : Started PetClinicIntegrationTests in 5.927 seconds (process running for 13.953)
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.224</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.PetClinicIntegrationTests</className>
+          <testName>testOwnerDetails</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:29.438+05:30  INFO 9664 --- [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet &apos;dispatcherServlet&apos;
+2024-03-12T00:51:29.438+05:30  INFO 9664 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet &apos;dispatcherServlet&apos;
+2024-03-12T00:51:29.447+05:30  INFO 9664 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.model.ValidatorTests.xml</file>
+      <name>org.springframework.samples.petclinic.model.ValidatorTests</name>
+      <duration>0.9</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.9</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.866</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.model.ValidatorTests</className>
+          <testName>shouldNotValidateWhenFirstNameEmpty</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>00:51:16.368 [main] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 8.0.1.Final
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.owner.OwnerControllerTests.xml</file>
+      <name>org.springframework.samples.petclinic.owner.OwnerControllerTests</name>
+      <duration>4.698</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>4.698</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.758</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessUpdateOwnerFormHasErrors</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>00:51:17.583 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.OwnerControllerTests]: OwnerControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:51:17.847 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.springframe
+...[truncated 1513 chars]...
+ext : Initializing Spring TestDispatcherServlet &apos;&apos;
+2024-03-12T00:51:21.042+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet &apos;&apos;
+2024-03-12T00:51:21.047+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 5 ms
+2024-03-12T00:51:21.082+05:30  INFO 9664 --- [           main] o.s.s.p.owner.OwnerControllerTests       : Started OwnerControllerTests in 3.151 seconds (process running for 5.956)
+</stdout>
+          <stderr>WARNING: A Java agent has been loaded dynamically (C:\Users\Rahul_Sharma7\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.10\byte-buddy-agent-1.14.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+</stderr>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessCreationFormSuccess</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.024</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testInitFindForm</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.083</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testShowOwner</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testInitUpdateOwnerForm</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testInitCreationForm</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.016</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessFindFormByLastName</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessFindFormNoOwnersFound</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.018</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessFindFormSuccess</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.0</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessUpdateOwnerFormSuccess</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.02</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessCreationFormHasErrors</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.007</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.OwnerControllerTests</className>
+          <testName>testProcessUpdateOwnerFormUnchangedSuccess</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.owner.PetControllerTests.xml</file>
+      <name>org.springframework.samples.petclinic.owner.PetControllerTests</name>
+      <duration>0.558</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.558</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.039</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetControllerTests</className>
+          <testName>testProcessCreationFormSuccess</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:22.124+05:30  INFO 9664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.PetControllerTests]: PetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-12T00:51:22.141+05:30  INFO 9664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springf
+...[truncated 1520 chars]...
+ntext : Initializing Spring TestDispatcherServlet &apos;&apos;
+2024-03-12T00:51:22.497+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet &apos;&apos;
+2024-03-12T00:51:22.497+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2024-03-12T00:51:22.497+05:30  INFO 9664 --- [           main] o.s.s.p.owner.PetControllerTests         : Started PetControllerTests in 0.348 seconds (process running for 7.382)
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.012</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetControllerTests</className>
+          <testName>testProcessUpdateFormSuccess</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.062</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetControllerTests</className>
+          <testName>testInitUpdateForm</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetControllerTests</className>
+          <testName>testInitCreationForm</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.016</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetControllerTests</className>
+          <testName>testProcessCreationFormHasErrors</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.025</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetControllerTests</className>
+          <testName>testProcessUpdateFormHasErrors</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.owner.PetTypeFormatterTests.xml</file>
+      <name>org.springframework.samples.petclinic.owner.PetTypeFormatterTests</name>
+      <duration>0.053</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.053</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.048</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetTypeFormatterTests</className>
+          <testName>shouldThrowParseException</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.005</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetTypeFormatterTests</className>
+          <testName>testPrint</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.0</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.PetTypeFormatterTests</className>
+          <testName>shouldParse</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.owner.VisitControllerTests.xml</file>
+      <name>org.springframework.samples.petclinic.owner.VisitControllerTests</name>
+      <duration>0.366</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.366</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.05</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.VisitControllerTests</className>
+          <testName>testProcessNewVisitFormHasErrors</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:22.748+05:30  INFO 9664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.VisitControllerTests]: VisitControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-12T00:51:22.767+05:30  INFO 9664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.spr
+...[truncated 1530 chars]...
+ext : Initializing Spring TestDispatcherServlet &apos;&apos;
+2024-03-12T00:51:23.030+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet &apos;&apos;
+2024-03-12T00:51:23.030+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2024-03-12T00:51:23.047+05:30  INFO 9664 --- [           main] o.s.s.p.owner.VisitControllerTests       : Started VisitControllerTests in 0.267 seconds (process running for 7.921)
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.0</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.VisitControllerTests</className>
+          <testName>testProcessNewVisitFormSuccess</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.owner.VisitControllerTests</className>
+          <testName>testInitNewVisitForm</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.service.ClinicServiceTests.xml</file>
+      <name>org.springframework.samples.petclinic.service.ClinicServiceTests</name>
+      <duration>0.534</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.534</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.016</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldFindVets</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:29.563+05:30  INFO 9664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.ClinicServiceTests]: ClinicServiceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-12T00:51:29.581+05:30  INFO 9664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.sprin
+...[truncated 3748 chars]...
+pecialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.033</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldFindOwnersByLastName</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape &apos;&apos;
+Hibernate: select p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,t1_0.id,t1_0.name from pets p1_0 left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.owner_id=? order by p1_0.name
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? ord
+...[truncated 44 chars]...
+.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,t1_0.id,t1_0.name from pets p1_0 left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.owner_id=? order by p1_0.name
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape &apos;&apos;
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.041</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldAddNewVisitForPet</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: insert into visits (visit_date,description,id) values (?,?,default)
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.026</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldUpdateOwner</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: update owners set address=?,city=?,first_name=?,last_name=?,telephone=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.008</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldFindVisitsByPetId</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.025</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldInsertPetIntoDatabaseAndGenerateId</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0
+...[truncated 48 chars]...
+ere v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+Hibernate: insert into pets (birth_date,name,type_id,id) values (?,?,?,default)
+Hibernate: update pets set owner_id=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.008</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldInsertOwner</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape &apos;&apos;
+Hibernate: insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape &apos;&apos;
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.019</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldFindSingleOwnerWithPet</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.008</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldUpdatePetName</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: select v1_0.pet_id,v1_0.id,v1_0.visit_date,v1_0.description from visits v1_0 where v1_0.pet_id=? order by v1_0.visit_date
+Hibernate: update pets set birth_date=?,name=?,type_id=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=? order by p1_0.name
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.016</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.service.ClinicServiceTests</className>
+          <testName>shouldFindAllPetTypes</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.system.CrashControllerIntegrationTests.xml</file>
+      <name>org.springframework.samples.petclinic.system.CrashControllerIntegrationTests</name>
+      <duration>1.037</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>1.037</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.083</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.system.CrashControllerIntegrationTests</className>
+          <testName>testTriggerExceptionHtml</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:30.100+05:30  INFO 9664 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-&apos;`&apos;   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`&apos;-&apos;__     ___ __    _ ___ _______
+ |       | &apos;---&apos;&apos;(_/._)-&apos;(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |     
+...[truncated 9409 chars]...
+tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.088</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.system.CrashControllerIntegrationTests</className>
+          <testName>testTriggerExceptionJson</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:31.047+05:30 ERROR 9664 --- [o-auto-2-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: Expected: controller used to showcase what happens when an exception is thrown] with root cause
+
+java.lang.RuntimeException: Expected: controller used to showcase what happens when an exception is thrown
+	at org.springframework.samples.petclinic.sy
+...[truncated 6379 chars]...
+tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.17.jar:10.1.17]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.system.CrashControllerTests.xml</file>
+      <name>org.springframework.samples.petclinic.system.CrashControllerTests</name>
+      <duration>0.008</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.008</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.008</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.system.CrashControllerTests</className>
+          <testName>testTriggerException</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.vet.VetControllerTests.xml</file>
+      <name>org.springframework.samples.petclinic.vet.VetControllerTests</name>
+      <duration>0.304</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.304</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.vet.VetControllerTests</className>
+          <testName>testShowVetListHtml</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <stdout>2024-03-12T00:51:31.126+05:30  INFO 9664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.vet.VetControllerTests]: VetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2024-03-12T00:51:31.142+05:30  INFO 9664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springfra
+...[truncated 1517 chars]...
+text : Initializing Spring TestDispatcherServlet &apos;&apos;
+2024-03-12T00:51:31.313+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet &apos;&apos;
+2024-03-12T00:51:31.313+05:30  INFO 9664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2024-03-12T00:51:31.313+05:30  INFO 9664 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : Started VetControllerTests in 0.166 seconds (process running for 16.201)
+</stdout>
+          <failedSince>0</failedSince>
+        </case>
+        <case>
+          <duration>0.083</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.vet.VetControllerTests</className>
+          <testName>testShowResourcesVetList</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+    <suite>
+      <file>C:\Users\Rahul_Sharma7\.jenkins\workspace\petClinic_DeclarativePipeline\target\surefire-reports\TEST-org.springframework.samples.petclinic.vet.VetTests.xml</file>
+      <name>org.springframework.samples.petclinic.vet.VetTests</name>
+      <duration>0.017</duration>
+      <startTime>-1</startTime>
+      <properties/>
+      <time>0.017</time>
+      <nodeId>47</nodeId>
+      <enclosingBlocks>
+        <string>44</string>
+      </enclosingBlocks>
+      <enclosingBlockNames>
+        <string>Declarative: Post Actions</string>
+      </enclosingBlockNames>
+      <cases>
+        <case>
+          <duration>0.017</duration>
+          <startTime>-1</startTime>
+          <className>org.springframework.samples.petclinic.vet.VetTests</className>
+          <testName>testSerialization</testName>
+          <skipped>false</skipped>
+          <properties/>
+          <failedSince>0</failedSince>
+        </case>
+      </cases>
+    </suite>
+  </suites>
+  <duration>14.911001</duration>
+  <skipOldReports>false</skipOldReports>
+  <startTime>-1</startTime>
+  <stdioRetention>NONE</stdioRetention>
+  <keepProperties>false</keepProperties>
+</result>

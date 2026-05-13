@@ -1,0 +1,8 @@
+*/target/**
+.classpath
+.project
+.settings/
+target/
+*.iml
+*.class
+/APITesting_RestAssured/target/

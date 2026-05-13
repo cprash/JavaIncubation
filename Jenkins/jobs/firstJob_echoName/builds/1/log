@@ -1,0 +1,10 @@
+Started by user [8mha:////4DmDpZrw4zg1nGME64Jvwb0AAWl1qgTp5JRRCE/LpnpIAAAAoh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzeEgYx/dLi1CL9osSM0pzijMSi3EQjQyNLQwCo5cEwywAAAA==[0mRahul Sharma7
+Running as SYSTEM
+Building in workspace C:\Users\Rahul_Sharma7\.jenkins\workspace\firstJob_echoName
+[firstJob_echoName] $ cmd /c call C:\Users\RAHUL_~1\AppData\Local\Temp\jenkins11940328509809429194.bat
+
+C:\Users\Rahul_Sharma7\.jenkins\workspace\firstJob_echoName>echo "Rahul Sharma" 
+"Rahul Sharma"
+
+C:\Users\Rahul_Sharma7\.jenkins\workspace\firstJob_echoName>exit 0 
+Finished: SUCCESS

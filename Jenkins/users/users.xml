@@ -1,0 +1,14 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<hudson.model.UserIdMapper>
+  <version>1</version>
+  <idToDirectoryNameMap class="concurrent-hash-map">
+    <entry>
+      <string>rahulsharma21291</string>
+      <string>rahulsharma212_14509821092021525654</string>
+    </entry>
+    <entry>
+      <string>rahul_sharma7</string>
+      <string>RahulSharma7_1948898585657394491</string>
+    </entry>
+  </idToDirectoryNameMap>
+</hudson.model.UserIdMapper>
